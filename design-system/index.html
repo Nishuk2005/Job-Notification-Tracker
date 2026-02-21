@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KodNest Premium Build System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="components.css">
+  <link rel="stylesheet" href="layout.css">
+</head>
+<body>
+  <div class="app-container">
+    
+    <!-- Top Bar -->
+    <header class="top-bar">
+      <div class="top-bar-left">KodNest Premium</div>
+      <div class="top-bar-center">
+        <span class="progress-indicator">Step 1 / 5</span>
+      </div>
+      <div class="top-bar-right">
+        <span class="badge badge-not-started">Not Started</span>
+      </div>
+    </header>
+
+    <!-- Context Header -->
+    <section class="context-header">
+      <h1>Design System Reference</h1>
+      <p>A calm, intentional foundation for building serious B2C products.</p>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      
+      <!-- Primary Workspace -->
+      <div class="primary-workspace">
+        
+        <div class="card">
+          <h2>Typography</h2>
+          <p>Headings use a confident serif typeface with generous spacing. Body text is set in a clean sans-serif at 16–18px with a line-height of 1.7 for optimal readability.</p>
+          <h3>Example Heading</h3>
+          <p>This is body text demonstrating the typography system. Notice the comfortable line-height and maximum width constraint that keeps text blocks readable.</p>
+        </div>
+
+        <div class="card">
+          <h2>Buttons</h2>
+          <div style="display: flex; gap: 16px; margin-top: 24px;">
+            <button class="btn btn-primary">Primary Action</button>
+            <button class="btn btn-secondary">Secondary Action</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Form Elements</h2>
+          <input type="text" class="input" placeholder="Enter text here" style="margin-top: 16px;">
+        </div>
+
+        <div class="card">
+          <h2>Status Badges</h2>
+          <div style="display: flex; gap: 16px; margin-top: 24px;">
+            <span class="badge badge-not-started">Not Started</span>
+            <span class="badge badge-in-progress">In Progress</span>
+            <span class="badge badge-shipped">Shipped</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Secondary Panel -->
+      <aside class="secondary-panel">
+        
+        <div class="secondary-panel-section">
+          <h3>Step Explanation</h3>
+          <p style="font-size: 14px; line-height: 1.6;">Review the design system components and understand the visual language before building features.</p>
+        </div>
+
+        <div class="secondary-panel-section">
+          <h3>Prompt</h3>
+          <div class="prompt-box">Create a button component using the KodNest design tokens</div>
+        </div>
+
+        <div class="secondary-panel-section">
+          <div class="secondary-panel-actions">
+            <button class="btn btn-secondary">Copy Prompt</button>
+            <button class="btn btn-secondary">Build in Lovable</button>
+            <button class="btn btn-secondary">It Worked</button>
+            <button class="btn btn-secondary">Report Error</button>
+            <button class="btn btn-secondary">Add Screenshot</button>
+          </div>
+        </div>
+
+      </aside>
+
+    </main>
+
+    <!-- Proof Footer -->
+    <footer class="proof-footer">
+      <h3>Proof of Completion</h3>
+      <div class="proof-checklist">
+        <label class="proof-checklist-item">
+          <input type="checkbox">
+          <span>UI Built</span>
+        </label>
+        <label class="proof-checklist-item">
+          <input type="checkbox">
+          <span>Logic Working</span>
+        </label>
+        <label class="proof-checklist-item">
+          <input type="checkbox">
+          <span>Test Passed</span>
+        </label>
+        <label class="proof-checklist-item">
+          <input type="checkbox">
+          <span>Deployed</span>
+        </label>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>

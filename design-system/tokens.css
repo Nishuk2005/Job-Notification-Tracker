@@ -1,0 +1,48 @@
+/**
+ * KodNest Premium Build System
+ * Design Tokens
+ */
+
+:root {
+  /* Color System - Maximum 4 colors */
+  --color-background: #F7F6F3;
+  --color-text-primary: #111111;
+  --color-accent: #8B0000;
+  --color-success: #2D5016;
+  --color-warning: #8B6914;
+  --color-border: #D4D2CC;
+  --color-surface: #FFFFFF;
+
+  /* Typography Scale */
+  --font-serif: 'Crimson Pro', 'Georgia', serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  
+  --font-size-body: 16px;
+  --font-size-body-large: 18px;
+  --font-size-heading-1: 48px;
+  --font-size-heading-2: 32px;
+  --font-size-heading-3: 24px;
+  --font-size-small: 14px;
+  
+  --line-height-body: 1.7;
+  --line-height-heading: 1.2;
+  
+  --text-max-width: 720px;
+
+  /* Spacing System - Consistent Scale */
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 40px;
+  --space-xl: 64px;
+
+  /* Layout Grid */
+  --workspace-primary: 70%;
+  --workspace-secondary: 30%;
+
+  /* Interaction */
+  --transition-speed: 175ms;
+  --transition-timing: ease-in-out;
+  --border-radius: 4px;
+  --border-width: 1px;
+}
