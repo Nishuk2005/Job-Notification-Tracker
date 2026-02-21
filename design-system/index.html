@@ -6,7 +6,7 @@
   <title>KodNest Premium Build System</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="tokens.css">
   <link rel="stylesheet" href="base.css">
   <link rel="stylesheet" href="components.css">
@@ -29,7 +29,7 @@
     <!-- Context Header -->
     <section class="context-header">
       <h1>Design System Reference</h1>
-      <p>A calm, intentional foundation for building serious B2C products.</p>
+      <p>A calm, intentional foundation for building serious B2C products with confidence and clarity.</p>
     </section>
 
     <!-- Main Content -->
@@ -39,23 +39,27 @@
       <div class="primary-workspace">
         
         <div class="card">
-          <h2>Typography</h2>
+          <h2>Typography System</h2>
           <p>Headings use a confident serif typeface with generous spacing. Body text is set in a clean sans-serif at 16–18px with a line-height of 1.7 for optimal readability.</p>
-          <h3>Example Heading</h3>
-          <p>This is body text demonstrating the typography system. Notice the comfortable line-height and maximum width constraint that keeps text blocks readable.</p>
+          <h3>Example Subheading</h3>
+          <p>This is body text demonstrating the typography system. Notice the comfortable line-height and maximum width constraint that keeps text blocks readable and scannable.</p>
         </div>
 
         <div class="card">
-          <h2>Buttons</h2>
-          <div style="display: flex; gap: 16px; margin-top: 24px;">
+          <h2>Button Components</h2>
+          <p>Primary actions use the deep red accent color. Secondary actions maintain a subtle, outlined style.</p>
+          <div style="display: flex; gap: 16px; margin-top: 24px; flex-wrap: wrap;">
             <button class="btn btn-primary">Primary Action</button>
             <button class="btn btn-secondary">Secondary Action</button>
+            <button class="btn btn-primary" disabled>Disabled State</button>
           </div>
         </div>
 
         <div class="card">
           <h2>Form Elements</h2>
-          <input type="text" class="input" placeholder="Enter text here" style="margin-top: 16px;">
+          <p>Clean borders, clear focus states, and intentional spacing create a calm input experience.</p>
+          <input type="text" class="input" placeholder="Enter your project name" style="margin-top: 16px;">
+          <input type="text" class="input" placeholder="Disabled input" disabled style="margin-top: 16px;">
         </div>
 
         <div class="card">

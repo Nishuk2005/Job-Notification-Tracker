@@ -7,11 +7,16 @@
   /* Color System - Maximum 4 colors */
   --color-background: #F7F6F3;
   --color-text-primary: #111111;
+  --color-text-secondary: #666666;
   --color-accent: #8B0000;
+  --color-accent-hover: #6D0000;
+  --color-accent-light: rgba(139, 0, 0, 0.08);
   --color-success: #2D5016;
   --color-warning: #8B6914;
-  --color-border: #D4D2CC;
+  --color-border: #E0DED8;
+  --color-border-hover: #C8C6C0;
   --color-surface: #FFFFFF;
+  --color-hover: rgba(0, 0, 0, 0.04);
 
   /* Typography Scale */
   --font-serif: 'Crimson Pro', 'Georgia', serif;
@@ -19,13 +24,13 @@
   
   --font-size-body: 16px;
   --font-size-body-large: 18px;
-  --font-size-heading-1: 48px;
-  --font-size-heading-2: 32px;
+  --font-size-heading-1: 56px;
+  --font-size-heading-2: 36px;
   --font-size-heading-3: 24px;
   --font-size-small: 14px;
   
   --line-height-body: 1.7;
-  --line-height-heading: 1.2;
+  --line-height-heading: 1.15;
   
   --text-max-width: 720px;
 
@@ -45,4 +50,9 @@
   --transition-timing: ease-in-out;
   --border-radius: 4px;
   --border-width: 1px;
+  
+  /* Shadows - Minimal, intentional */
+  --shadow-subtle: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-card: 0 2px 4px rgba(0, 0, 0, 0.04);
+  --shadow-elevated: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
